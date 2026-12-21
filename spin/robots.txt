@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phamthaibinhan1.github.io/spin/sitemap.xml
